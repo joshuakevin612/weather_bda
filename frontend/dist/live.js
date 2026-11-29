@@ -23,7 +23,7 @@ export function watchRefresh(root, form, signal, refresh) {
   form?.addEventListener('input', event => {
     if (['from', 'to'].includes(event.target.name)) follow = false;
   }, { signal });
-  window.addEventListener('monsoon-refresh', () => {
+  window.addEventListener('atmoscope-refresh', () => {
     if (root.isConnected && !signal.aborted) refresh(follow);
   }, { signal });
 }

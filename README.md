@@ -1,4 +1,4 @@
-# Monsoon · Weather Big Data Analytics
+# Atmoscope · Weather Big Data Analytics
 
 A weather analytics dashboard backed by FastAPI and PostgreSQL. Explore weather observations and trends, compare locations, submit and track citizen reports, and use staff tools for moderation and data ingestion.
 

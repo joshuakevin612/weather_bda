@@ -69,7 +69,7 @@ export function enhanceMotion(page,{dashboardOnly=false}={}){
   });
   if(!dashboardOnly)ScrollTrigger.refresh();sceneTone();
 }
-media.addEventListener('change',()=>window.dispatchEvent(new Event('monsoon-motion-change')));
+media.addEventListener('change',()=>window.dispatchEvent(new Event('atmoscope-motion-change')));
 window.addEventListener('scroll',sceneTone,{passive:true});
 window.addEventListener('resize',()=>{
   document.documentElement.style.setProperty('--viewport-width',document.documentElement.clientWidth+'px');

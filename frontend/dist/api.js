@@ -1,4 +1,4 @@
-const config = window.MONSOON_CONFIG;
+const config = window.ATMOSCOPE_CONFIG;
 let token = null;
 const cooldowns = new Map();
 export function setToken(value) { token = value; }

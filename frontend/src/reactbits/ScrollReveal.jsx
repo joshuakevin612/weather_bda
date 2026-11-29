@@ -4,7 +4,7 @@ import { Children, useEffect, useLayoutEffect, useMemo, useRef, useState } from 
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-// Layout is themed in dist/bold.css for Monsoon.
+// Layout is themed in dist/bold.css for Atmoscope.
 
 gsap.registerPlugin(ScrollTrigger);
 
